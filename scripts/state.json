@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -225,17 +225,12 @@
     "7bfed0604d8cb444",
     "fdcbd69684c8f751",
     "38e7f0747aa5534c",
-    "d50110ded229c1b1"
+    "d50110ded229c1b1",
+    "17a0a9b491786cd1"
   ],
-  "posts_generated": 225,
-  "last_run": "2026-12-02T21:04:40.009117+00:00",
+  "posts_generated": 226,
+  "last_run": "2026-12-04T00:41:06.911566+00:00",
   "history": [
-    {
-      "date": "2026-10-13",
-      "category": "dev-tools",
-      "title": "GitHub Copilot에게 코드베이스 가르치기 | 설정 방법 공부 정리",
-      "source_url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/"
-    },
     {
       "date": "2026-10-14",
       "category": "design-tools",
@@ -529,6 +524,12 @@
       "category": "design-tools",
       "title": "Figma 에이전트 플랫폼 보안 공부 정리 | 토큰이랑 샌드박스가 어떻게 연결되는 걸까",
       "source_url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "design-craft",
+      "title": "Hindsight 공부 정리 | AI 에이전트 기억 설계 살펴보기",
+      "source_url": "https://story.pxd.co.kr/1932"
     }
   ]
 }
