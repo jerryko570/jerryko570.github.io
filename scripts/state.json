@@ -1,5 +1,5 @@
 {
-  "last_category_index": 1,
+  "last_category_index": 2,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -226,17 +226,12 @@
     "fdcbd69684c8f751",
     "38e7f0747aa5534c",
     "d50110ded229c1b1",
-    "17a0a9b491786cd1"
+    "17a0a9b491786cd1",
+    "b9ff5bbf9b400b0a"
   ],
-  "posts_generated": 226,
-  "last_run": "2026-12-04T00:41:06.911566+00:00",
+  "posts_generated": 227,
+  "last_run": "2026-12-06T06:54:06.218632+00:00",
   "history": [
-    {
-      "date": "2026-10-14",
-      "category": "design-tools",
-      "title": "Figma Sightlines #3 공부 정리 | 빠름이 아닌 좋음을 목표로 AI를 쓴다는 게",
-      "source_url": "https://www.figma.com/blog/sightlines-issue-no3/"
-    },
     {
       "date": "2026-10-15",
       "category": "design-craft",
@@ -530,6 +525,12 @@
       "category": "design-craft",
       "title": "Hindsight 공부 정리 | AI 에이전트 기억 설계 살펴보기",
       "source_url": "https://story.pxd.co.kr/1932"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "frontend",
+      "title": "Vercel Tinsel Alpha 공부 정리 | 모델도 역할 분담을 하는구나",
+      "source_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
     }
   ]
 }
