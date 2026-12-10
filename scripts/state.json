@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -229,17 +229,12 @@
     "17a0a9b491786cd1",
     "b9ff5bbf9b400b0a",
     "4f74d0be62886077",
-    "ccf5f906a0bf460d"
+    "ccf5f906a0bf460d",
+    "a27d0f8becad3453"
   ],
-  "posts_generated": 229,
-  "last_run": "2026-12-10T12:48:40.074210+00:00",
+  "posts_generated": 230,
+  "last_run": "2026-12-10T14:00:36.912973+00:00",
   "history": [
-    {
-      "date": "2026-10-17",
-      "category": "dev-tools",
-      "title": "Junie Local, RTX Spark 지원 공부 정리 | 로컬 AI 코딩 어디까지 왔나",
-      "source_url": "https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/"
-    },
     {
       "date": "2026-10-18",
       "category": "design-tools",
@@ -533,6 +528,12 @@
       "category": "design-tools",
       "title": "Source 멀티 에이전트 구조 공부 정리 | 에이전트 사이에서 뭐가 깨지나",
       "source_url": "https://www.webflow.com/blog/multi-agent-system-in-source"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "design-craft",
+      "title": "토스 디자이너 채용 과제 기획 정리 | AI 시대에 뭘 보려 한 걸까",
+      "source_url": "https://toss.tech/article/challenge2026"
     }
   ]
 }
