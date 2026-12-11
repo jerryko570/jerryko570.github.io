@@ -1,5 +1,5 @@
 {
-  "last_category_index": 1,
+  "last_category_index": 2,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -230,17 +230,12 @@
     "b9ff5bbf9b400b0a",
     "4f74d0be62886077",
     "ccf5f906a0bf460d",
-    "a27d0f8becad3453"
+    "a27d0f8becad3453",
+    "1b682eba5cc17768"
   ],
-  "posts_generated": 230,
-  "last_run": "2026-12-10T14:00:36.912973+00:00",
+  "posts_generated": 231,
+  "last_run": "2026-12-11T14:33:11.421879+00:00",
   "history": [
-    {
-      "date": "2026-10-18",
-      "category": "design-tools",
-      "title": "Figma Code Layers 오픈 베타 공부 정리 | 캔버스 위에서 코드가 산다는 게 뭔가",
-      "source_url": "https://www.figma.com/blog/design-together-with-code-layers/"
-    },
     {
       "date": "2026-10-19",
       "category": "design-craft",
@@ -534,6 +529,12 @@
       "category": "design-craft",
       "title": "토스 디자이너 채용 과제 기획 정리 | AI 시대에 뭘 보려 한 걸까",
       "source_url": "https://toss.tech/article/challenge2026"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "frontend",
+      "title": "Astro 7.5 공부 정리 | 빌드 결과물이 환경에 묶여 있다는 것",
+      "source_url": "https://astro.build/blog/astro-750/"
     }
   ]
 }
