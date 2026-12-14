@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -233,17 +233,12 @@
     "a27d0f8becad3453",
     "1b682eba5cc17768",
     "c530ccf1893932c2",
-    "7e31180f0f91e9ba"
+    "7e31180f0f91e9ba",
+    "e01215418d789ebd"
   ],
-  "posts_generated": 233,
-  "last_run": "2026-12-13T12:47:57.458707+00:00",
+  "posts_generated": 234,
+  "last_run": "2026-12-14T13:29:03.790129+00:00",
   "history": [
-    {
-      "date": "2026-10-21",
-      "category": "dev-tools",
-      "title": "GitHub Copilot 에이전트 워크플로 공부 정리 | 실행은 AI가, 책임은 사람이",
-      "source_url": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/"
-    },
     {
       "date": "2026-10-22",
       "category": "design-tools",
@@ -537,6 +532,12 @@
       "category": "design-tools",
       "title": "Figma PM의 AI 툴킷 공부 정리 | 도구보다 지시문 설계가 먼저인 이유",
       "source_url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "design-craft",
+      "title": "약관 화면을 다시 짠 토스뱅크 케이스 공부 정리",
+      "source_url": "https://toss.tech/article/terms"
     }
   ]
 }
