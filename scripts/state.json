@@ -1,5 +1,5 @@
 {
-  "last_category_index": 1,
+  "last_category_index": 2,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -234,17 +234,12 @@
     "1b682eba5cc17768",
     "c530ccf1893932c2",
     "7e31180f0f91e9ba",
-    "e01215418d789ebd"
+    "e01215418d789ebd",
+    "3bee7f8c298395c8"
   ],
-  "posts_generated": 234,
-  "last_run": "2026-12-14T13:29:03.790129+00:00",
+  "posts_generated": 235,
+  "last_run": "2026-12-15T19:09:27.705752+00:00",
   "history": [
-    {
-      "date": "2026-10-22",
-      "category": "design-tools",
-      "title": "Webflow Campaigns 공부 정리 | 마케터가 직접 만든다는 게 어디까지인지",
-      "source_url": "https://webflowmarketingmain.com/blog/campaigns-launch"
-    },
     {
       "date": "2026-10-23",
       "category": "design-craft",
@@ -538,6 +533,12 @@
       "category": "design-craft",
       "title": "약관 화면을 다시 짠 토스뱅크 케이스 공부 정리",
       "source_url": "https://toss.tech/article/terms"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "frontend",
+      "title": "QuiverAI Arrow 2.5 공부 정리 | AI가 SVG를 그린다는 게 어디까지인 걸까",
+      "source_url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free"
     }
   ]
 }
