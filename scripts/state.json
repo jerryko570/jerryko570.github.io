@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -237,17 +237,12 @@
     "e01215418d789ebd",
     "3bee7f8c298395c8",
     "e86aae62215a24bc",
-    "5dbc6b8b69214ab8"
+    "5dbc6b8b69214ab8",
+    "a3ac9a117675a051"
   ],
-  "posts_generated": 237,
-  "last_run": "2026-12-17T05:23:19.838327+00:00",
+  "posts_generated": 238,
+  "last_run": "2026-12-18T04:52:14.304133+00:00",
   "history": [
-    {
-      "date": "2026-10-25",
-      "category": "dev-tools",
-      "title": "ChatGPT 스토리지 확장 공부 정리 | Habitat이 뭔지 알아봤다",
-      "source_url": "https://openai.com/index/scaling-storage-one-billion-users-part-two"
-    },
     {
       "date": "2026-10-26",
       "category": "design-tools",
@@ -541,6 +536,12 @@
       "category": "design-tools",
       "title": "Figma Agent 업데이트 9가지 공부 정리 | 에이전트가 기억한다는 게 뭔 의미일까",
       "source_url": "https://www.figma.com/blog/9-figma-agent-updates/"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "design-craft",
+      "title": "토스뱅크 페이퍼제로 공부 정리 | 사람은 마지막에만 개입한다는 것",
+      "source_url": "https://toss.tech/article/paper-zero-1"
     }
   ]
 }
