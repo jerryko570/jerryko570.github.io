@@ -1,5 +1,5 @@
 {
-  "last_category_index": 1,
+  "last_category_index": 2,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -238,17 +238,12 @@
     "3bee7f8c298395c8",
     "e86aae62215a24bc",
     "5dbc6b8b69214ab8",
-    "a3ac9a117675a051"
+    "a3ac9a117675a051",
+    "9fee04040cc27731"
   ],
-  "posts_generated": 238,
-  "last_run": "2026-12-18T04:52:14.304133+00:00",
+  "posts_generated": 239,
+  "last_run": "2026-12-19T04:42:18.685227+00:00",
   "history": [
-    {
-      "date": "2026-10-26",
-      "category": "design-tools",
-      "title": "Webflow Cloud RSS 피드 공부 정리 | CMS 필드 설계가 출력을 정한다",
-      "source_url": "https://webflowmarketingmain.com/blog/webflow-blog-rss-newsletter-feed"
-    },
     {
       "date": "2026-10-27",
       "category": "design-craft",
@@ -542,6 +537,12 @@
       "category": "design-craft",
       "title": "토스뱅크 페이퍼제로 공부 정리 | 사람은 마지막에만 개입한다는 것",
       "source_url": "https://toss.tech/article/paper-zero-1"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "frontend",
+      "title": "Vercel Sandbox Android 공부 정리 | 에뮬레이터 없이 브라우저에서 모바일 화면 보기",
+      "source_url": "https://vercel.com/changelog/run-android-in-vercel-sandbox"
     }
   ]
 }
