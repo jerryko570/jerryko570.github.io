@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -241,17 +241,12 @@
     "a3ac9a117675a051",
     "9fee04040cc27731",
     "335585030f1da7f4",
-    "7a4eb9bd2c16f828"
+    "7a4eb9bd2c16f828",
+    "57b60c0d6282f4e8"
   ],
-  "posts_generated": 241,
-  "last_run": "2026-12-21T04:57:12.599862+00:00",
+  "posts_generated": 242,
+  "last_run": "2026-12-22T06:12:50.502736+00:00",
   "history": [
-    {
-      "date": "2026-10-29",
-      "category": "dev-tools",
-      "title": "GitHub Universe 2026 훑어보면서 든 생각 | Copilot이 에이전트를 조율하는 쪽으로",
-      "source_url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/"
-    },
     {
       "date": "2026-10-30",
       "category": "design-tools",
@@ -545,6 +540,12 @@
       "category": "design-tools",
       "title": "Webflow MCP 업데이트 공부 정리 | 에이전트가 점검까지 맡으면 사람은?",
       "source_url": "https://www.webflow.com/blog/mcp-site-audits"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "design-craft",
+      "title": "팩스를 화면으로 올리기까지 | 토스뱅크 웹팩스 케이스 정리",
+      "source_url": "https://toss.tech/article/paper-zero-3"
     }
   ]
 }
