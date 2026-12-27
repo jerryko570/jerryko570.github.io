@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -245,17 +245,12 @@
     "57b60c0d6282f4e8",
     "f415254ba011f09f",
     "4fab33da78714cc2",
-    "3cc0ef2648c9af55"
+    "3cc0ef2648c9af55",
+    "54176864695c15fb"
   ],
-  "posts_generated": 245,
-  "last_run": "2026-12-26T05:23:40.953217+00:00",
+  "posts_generated": 246,
+  "last_run": "2026-12-27T05:11:32.486422+00:00",
   "history": [
-    {
-      "date": "2026-11-02",
-      "category": "dev-tools",
-      "title": "JetBrains 원격 개발 업데이트 정리 | 로컬처럼 느껴진다는 기준",
-      "source_url": "https://blog.jetbrains.com/platform/2026/10/remote-development-in-2026-3-what-s-new/"
-    },
     {
       "date": "2026-11-03",
       "category": "design-tools",
@@ -549,6 +544,12 @@
       "category": "design-tools",
       "title": "Webflow Cloud + Supabase Auth 공부 정리 | 인증 기반 쌓기",
       "source_url": "https://www.webflow.com/blog/supabase-auth-webflow-cloud"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "design-craft",
+      "title": "토스 페이퍼 제로 5편 공부 정리 | 버튼 하나 뒤에 쌓인 결정들",
+      "source_url": "https://toss.tech/article/paper-zero-5"
     }
   ]
 }
