@@ -1,5 +1,5 @@
 {
-  "last_category_index": 1,
+  "last_category_index": 2,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -246,17 +246,12 @@
     "f415254ba011f09f",
     "4fab33da78714cc2",
     "3cc0ef2648c9af55",
-    "54176864695c15fb"
+    "54176864695c15fb",
+    "6113063979c40285"
   ],
-  "posts_generated": 246,
-  "last_run": "2026-12-27T05:11:32.486422+00:00",
+  "posts_generated": 247,
+  "last_run": "2026-12-28T05:43:22.739516+00:00",
   "history": [
-    {
-      "date": "2026-11-03",
-      "category": "design-tools",
-      "title": "Figma Weave 공부 정리 | 창작 과정이 산출물이 되는 도구",
-      "source_url": "https://www.figma.com/blog/the-tldr-on-figma-weave/"
-    },
     {
       "date": "2026-11-04",
       "category": "design-craft",
@@ -550,6 +545,12 @@
       "category": "design-craft",
       "title": "토스 페이퍼 제로 5편 공부 정리 | 버튼 하나 뒤에 쌓인 결정들",
       "source_url": "https://toss.tech/article/paper-zero-5"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "frontend",
+      "title": "Nitro v3 공부 정리 | 덜어내니까 빨라진 서버 프레임워크",
+      "source_url": "https://vercel.com/blog/nitro-v3-on-vercel"
     }
   ]
 }
