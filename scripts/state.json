@@ -1,5 +1,5 @@
 {
-  "last_category_index": 3,
+  "last_category_index": 0,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -248,17 +248,12 @@
     "3cc0ef2648c9af55",
     "54176864695c15fb",
     "6113063979c40285",
-    "7b50ea61bc15ef2b"
+    "7b50ea61bc15ef2b",
+    "f7ea7ad5a9ae5a23"
   ],
-  "posts_generated": 248,
-  "last_run": "2026-12-29T06:42:17.760246+00:00",
+  "posts_generated": 249,
+  "last_run": "2026-12-30T05:48:04.345499+00:00",
   "history": [
-    {
-      "date": "2026-11-05",
-      "category": "frontend",
-      "title": "Vercel Security Review 공부 정리 | push할 때마다 보안 검사가 돌아간다는 게",
-      "source_url": "https://vercel.com/changelog/vercel-security-review-public-beta"
-    },
     {
       "date": "2026-11-06",
       "category": "dev-tools",
@@ -552,6 +547,12 @@
       "category": "dev-tools",
       "title": "MCP 인증 구조 공부 정리 | OAuth 2.1이 왜 거기서 나와",
       "source_url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "design-tools",
+      "title": "Source by Webflow 베타 공부 정리 | AEO라는 개념이 흥미로웠다",
+      "source_url": "https://www.webflow.com/blog/source-notes-now-in-beta"
     }
   ]
 }
