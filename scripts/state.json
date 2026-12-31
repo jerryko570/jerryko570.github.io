@@ -1,5 +1,5 @@
 {
-  "last_category_index": 0,
+  "last_category_index": 1,
   "seen_url_hashes": [
     "534b48eb6308ccd2",
     "dd8df710b1d2a92d",
@@ -249,17 +249,12 @@
     "54176864695c15fb",
     "6113063979c40285",
     "7b50ea61bc15ef2b",
-    "f7ea7ad5a9ae5a23"
+    "f7ea7ad5a9ae5a23",
+    "a103863abfe730aa"
   ],
-  "posts_generated": 249,
-  "last_run": "2026-12-30T05:48:04.345499+00:00",
+  "posts_generated": 250,
+  "last_run": "2026-12-31T05:49:56.352204+00:00",
   "history": [
-    {
-      "date": "2026-11-06",
-      "category": "dev-tools",
-      "title": "GitHub 새 Git 스토리지 아키텍처 훑어보면서 든 생각",
-      "source_url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/"
-    },
     {
       "date": "2026-11-07",
       "category": "design-tools",
@@ -553,6 +548,12 @@
       "category": "design-tools",
       "title": "Source by Webflow 베타 공부 정리 | AEO라는 개념이 흥미로웠다",
       "source_url": "https://www.webflow.com/blog/source-notes-now-in-beta"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "design-craft",
+      "title": "Search Console 공부 정리 | 색인됐다고 검색에 뜨는 게 아니었다",
+      "source_url": "https://story.pxd.co.kr/1934"
     }
   ]
 }
